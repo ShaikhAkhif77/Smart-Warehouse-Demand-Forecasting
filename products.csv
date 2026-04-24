@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,UnitCost,UnitPrice,Weight_kg
+PRD001,Home Appliances Item 1,Home Appliances,299.22,657.58,15.62
+PRD002,Electronics Item 2,Electronics,327.96,734.03,1.26
+PRD003,Office Supplies Item 3,Office Supplies,8.86,20.02,13.05
+PRD004,Electronics Item 4,Electronics,1270.14,1954.86,4.33
+PRD005,Office Supplies Item 5,Office Supplies,29.06,49.65,12.27
+PRD006,Electronics Item 6,Electronics,559.46,1147.92,12.28
+PRD007,Clothing Item 7,Clothing,13.13,18.97,4.73
+PRD008,Clothing Item 8,Clothing,37.59,81.74,10.33
+PRD009,Office Supplies Item 9,Office Supplies,17.11,26.0,13.64
+PRD010,Electronics Item 10,Electronics,409.14,597.58,19.32
+PRD011,Clothing Item 11,Clothing,19.33,47.76,4.69
+PRD012,Office Supplies Item 12,Office Supplies,10.83,24.81,9.95
+PRD013,Home Appliances Item 13,Home Appliances,114.51,221.36,3.73
+PRD014,Office Supplies Item 14,Office Supplies,10.58,19.03,10.98
+PRD015,Clothing Item 15,Clothing,11.53,17.66,9.05
+PRD016,Clothing Item 16,Clothing,52.76,91.06,18.45
+PRD017,Office Supplies Item 17,Office Supplies,17.06,30.67,19.23
+PRD018,Electronics Item 18,Electronics,521.37,1083.02,16.59
+PRD019,Clothing Item 19,Clothing,56.49,97.05,5.59
+PRD020,Electronics Item 20,Electronics,719.41,1703.3,19.74
+PRD021,Office Supplies Item 21,Office Supplies,11.11,22.77,0.38
+PRD022,Home Appliances Item 22,Home Appliances,368.0,594.8,15.45
+PRD023,Electronics Item 23,Electronics,1124.83,1889.45,18.31
+PRD024,Electronics Item 24,Electronics,716.43,1434.95,1.36
+PRD025,Home Appliances Item 25,Home Appliances,340.79,568.19,11.87
+PRD026,Clothing Item 26,Clothing,48.97,90.41,2.48
+PRD027,Clothing Item 27,Clothing,53.73,87.16,4.8
+PRD028,Clothing Item 28,Clothing,31.72,56.97,8.61
+PRD029,Clothing Item 29,Clothing,24.11,52.34,17.93
+PRD030,Electronics Item 30,Electronics,536.84,971.53,18.16
+PRD031,Home Appliances Item 31,Home Appliances,293.95,523.09,4.14
+PRD032,Electronics Item 32,Electronics,299.69,615.47,3.31
+PRD033,Clothing Item 33,Clothing,33.27,68.07,2.2
+PRD034,Office Supplies Item 34,Office Supplies,18.77,41.17,17.86
+PRD035,Home Appliances Item 35,Home Appliances,142.79,327.04,7.19
+PRD036,Clothing Item 36,Clothing,11.41,24.35,8.6
+PRD037,Office Supplies Item 37,Office Supplies,10.25,20.87,3.38
+PRD038,Home Appliances Item 38,Home Appliances,183.01,392.19,2.49
+PRD039,Office Supplies Item 39,Office Supplies,7.2,15.99,4.45
+PRD040,Office Supplies Item 40,Office Supplies,18.65,36.64,19.44
+PRD041,Office Supplies Item 41,Office Supplies,9.81,16.11,14.27
+PRD042,Electronics Item 42,Electronics,381.17,927.26,12.23
+PRD043,Clothing Item 43,Clothing,20.47,49.94,6.97
+PRD044,Electronics Item 44,Electronics,381.09,859.34,9.84
+PRD045,Office Supplies Item 45,Office Supplies,17.27,29.88,1.71
+PRD046,Office Supplies Item 46,Office Supplies,9.71,15.69,7.42
+PRD047,Office Supplies Item 47,Office Supplies,25.59,49.25,16.35
+PRD048,Office Supplies Item 48,Office Supplies,21.13,42.59,3.81
+PRD049,Electronics Item 49,Electronics,889.81,1787.54,4.48
+PRD050,Clothing Item 50,Clothing,27.39,58.53,12.94
